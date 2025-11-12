@@ -1,0 +1,42 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.idx
+*.ilg
+*.ind
+*.lof
+*.lot
+*.out
+*.toc
+*.dvi
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.synctex.gz(busy)
+*.run.xml
+*.loc
+*.soc
+*.nav
+*.snm
+
+# Output PDFs and docs
+*.pdf
+*.docx
+
+# VS Code / editor junk
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Images cache (keep directory)
+img/*
+!img/.gitkeep
+
+# Misc
+~$*
